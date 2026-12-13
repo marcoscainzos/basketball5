@@ -56038,11 +56038,11 @@
       "unit": "MIN",
       "answers": [
         {
-          "name": "Jaren Jackson Jr.",
+          "name": "Desmond Bane",
           "value": 2192
         },
         {
-          "name": "Desmond Bane",
+          "name": "Jaren Jackson Jr.",
           "value": 2192
         },
         {
@@ -56056,35 +56056,6 @@
         {
           "name": "Santi Aldama",
           "value": 1647
-        }
-      ]
-    },
-    {
-      "id": "live-minutes-MIN-2024-25",
-      "type": "team-season-minutes",
-      "prompt": "Top 5 en minutos jugados",
-      "detail": "MIN · 2024-25 · actualizado",
-      "unit": "MIN",
-      "answers": [
-        {
-          "name": "Anthony Edwards",
-          "value": 2858
-        },
-        {
-          "name": "Jaden McDaniels",
-          "value": 2597
-        },
-        {
-          "name": "Rudy Gobert",
-          "value": 2372
-        },
-        {
-          "name": "Julius Randle",
-          "value": 2212
-        },
-        {
-          "name": "Naz Reid",
-          "value": 2181
         }
       ]
     },
@@ -56114,6 +56085,35 @@
         {
           "name": "Kyle Filipowski",
           "value": 1508
+        }
+      ]
+    },
+    {
+      "id": "live-minutes-MIN-2024-25",
+      "type": "team-season-minutes",
+      "prompt": "Top 5 en minutos jugados",
+      "detail": "MIN · 2024-25 · actualizado",
+      "unit": "MIN",
+      "answers": [
+        {
+          "name": "Anthony Edwards",
+          "value": 2858
+        },
+        {
+          "name": "Jaden McDaniels",
+          "value": 2597
+        },
+        {
+          "name": "Rudy Gobert",
+          "value": 2372
+        },
+        {
+          "name": "Julius Randle",
+          "value": 2212
+        },
+        {
+          "name": "Naz Reid",
+          "value": 2181
         }
       ]
     },
@@ -56234,35 +56234,6 @@
       ]
     },
     {
-      "id": "live-minutes-GSW-2024-25",
-      "type": "team-season-minutes",
-      "prompt": "Top 5 en minutos jugados",
-      "detail": "GSW · 2024-25 · actualizado",
-      "unit": "MIN",
-      "answers": [
-        {
-          "name": "Stephen Curry",
-          "value": 2240
-        },
-        {
-          "name": "Draymond Green",
-          "value": 1970
-        },
-        {
-          "name": "Buddy Hield",
-          "value": 1848
-        },
-        {
-          "name": "Brandin Podziemski",
-          "value": 1705
-        },
-        {
-          "name": "Moses Moody",
-          "value": 1633
-        }
-      ]
-    },
-    {
       "id": "live-minutes-LAC-2024-25",
       "type": "team-season-minutes",
       "prompt": "Top 5 en minutos jugados",
@@ -56288,6 +56259,35 @@
         {
           "name": "Kris Dunn",
           "value": 1770
+        }
+      ]
+    },
+    {
+      "id": "live-minutes-GSW-2024-25",
+      "type": "team-season-minutes",
+      "prompt": "Top 5 en minutos jugados",
+      "detail": "GSW · 2024-25 · actualizado",
+      "unit": "MIN",
+      "answers": [
+        {
+          "name": "Stephen Curry",
+          "value": 2240
+        },
+        {
+          "name": "Draymond Green",
+          "value": 1970
+        },
+        {
+          "name": "Buddy Hield",
+          "value": 1848
+        },
+        {
+          "name": "Brandin Podziemski",
+          "value": 1705
+        },
+        {
+          "name": "Moses Moody",
+          "value": 1633
         }
       ]
     },
@@ -56408,35 +56408,6 @@
       ]
     },
     {
-      "id": "live-minutes-ATL-2024-25",
-      "type": "team-season-minutes",
-      "prompt": "Top 5 en minutos jugados",
-      "detail": "ATL · 2024-25 · actualizado",
-      "unit": "MIN",
-      "answers": [
-        {
-          "name": "Trae Young",
-          "value": 2723
-        },
-        {
-          "name": "Dyson Daniels",
-          "value": 2556
-        },
-        {
-          "name": "Onyeka Okongwu",
-          "value": 2049
-        },
-        {
-          "name": "Zaccharie Risacher",
-          "value": 1829
-        },
-        {
-          "name": "Jalen Johnson",
-          "value": 1277
-        }
-      ]
-    },
-    {
       "id": "live-minutes-ORL-2024-25",
       "type": "team-season-minutes",
       "prompt": "Top 5 en minutos jugados",
@@ -56462,6 +56433,35 @@
         {
           "name": "Tristan da Silva",
           "value": 1616
+        }
+      ]
+    },
+    {
+      "id": "live-minutes-ATL-2024-25",
+      "type": "team-season-minutes",
+      "prompt": "Top 5 en minutos jugados",
+      "detail": "ATL · 2024-25 · actualizado",
+      "unit": "MIN",
+      "answers": [
+        {
+          "name": "Trae Young",
+          "value": 2723
+        },
+        {
+          "name": "Dyson Daniels",
+          "value": 2556
+        },
+        {
+          "name": "Onyeka Okongwu",
+          "value": 2049
+        },
+        {
+          "name": "Zaccharie Risacher",
+          "value": 1829
+        },
+        {
+          "name": "Jalen Johnson",
+          "value": 1277
         }
       ]
     },
@@ -56524,35 +56524,6 @@
       ]
     },
     {
-      "id": "live-minutes-NYK-2024-25",
-      "type": "team-season-minutes",
-      "prompt": "Top 5 en minutos jugados",
-      "detail": "NYK · 2024-25 · actualizado",
-      "unit": "MIN",
-      "answers": [
-        {
-          "name": "Mikal Bridges",
-          "value": 3019
-        },
-        {
-          "name": "Josh Hart",
-          "value": 2882
-        },
-        {
-          "name": "OG Anunoby",
-          "value": 2691
-        },
-        {
-          "name": "Karl-Anthony Towns",
-          "value": 2502
-        },
-        {
-          "name": "Jalen Brunson",
-          "value": 2286
-        }
-      ]
-    },
-    {
       "id": "live-minutes-BRK-2024-25",
       "type": "team-season-minutes",
       "prompt": "Top 5 en minutos jugados",
@@ -56578,6 +56549,35 @@
         {
           "name": "Ziaire Williams",
           "value": 1529
+        }
+      ]
+    },
+    {
+      "id": "live-minutes-NYK-2024-25",
+      "type": "team-season-minutes",
+      "prompt": "Top 5 en minutos jugados",
+      "detail": "NYK · 2024-25 · actualizado",
+      "unit": "MIN",
+      "answers": [
+        {
+          "name": "Mikal Bridges",
+          "value": 3019
+        },
+        {
+          "name": "Josh Hart",
+          "value": 2882
+        },
+        {
+          "name": "OG Anunoby",
+          "value": 2691
+        },
+        {
+          "name": "Karl-Anthony Towns",
+          "value": 2502
+        },
+        {
+          "name": "Jalen Brunson",
+          "value": 2286
         }
       ]
     },
@@ -56698,35 +56698,6 @@
       ]
     },
     {
-      "id": "live-minutes-PHI-2024-25",
-      "type": "team-season-minutes",
-      "prompt": "Top 5 en minutos jugados",
-      "detail": "PHI · 2024-25 · actualizado",
-      "unit": "MIN",
-      "answers": [
-        {
-          "name": "Kelly Oubre Jr.",
-          "value": 2064
-        },
-        {
-          "name": "Tyrese Maxey",
-          "value": 1949
-        },
-        {
-          "name": "Guerschon Yabusele",
-          "value": 1882
-        },
-        {
-          "name": "Paul George",
-          "value": 1325
-        },
-        {
-          "name": "Ricky Council IV",
-          "value": 1235
-        }
-      ]
-    },
-    {
       "id": "live-minutes-CHI-2024-25",
       "type": "team-season-minutes",
       "prompt": "Top 5 en minutos jugados",
@@ -56756,31 +56727,31 @@
       ]
     },
     {
-      "id": "live-minutes-MIL-2024-25",
+      "id": "live-minutes-PHI-2024-25",
       "type": "team-season-minutes",
       "prompt": "Top 5 en minutos jugados",
-      "detail": "MIL · 2024-25 · actualizado",
+      "detail": "PHI · 2024-25 · actualizado",
       "unit": "MIN",
       "answers": [
         {
-          "name": "Brook Lopez",
-          "value": 2567
+          "name": "Kelly Oubre Jr.",
+          "value": 2064
         },
         {
-          "name": "Giannis Antetokounmpo",
-          "value": 2313
+          "name": "Tyrese Maxey",
+          "value": 1949
         },
         {
-          "name": "Taurean Prince",
-          "value": 2170
+          "name": "Guerschon Yabusele",
+          "value": 1882
         },
         {
-          "name": "Damian Lillard",
-          "value": 2115
+          "name": "Paul George",
+          "value": 1325
         },
         {
-          "name": "Gary Trent Jr.",
-          "value": 1901
+          "name": "Ricky Council IV",
+          "value": 1235
         }
       ]
     },
@@ -56810,6 +56781,35 @@
         {
           "name": "Jalen Duren",
           "value": 2017
+        }
+      ]
+    },
+    {
+      "id": "live-minutes-MIL-2024-25",
+      "type": "team-season-minutes",
+      "prompt": "Top 5 en minutos jugados",
+      "detail": "MIL · 2024-25 · actualizado",
+      "unit": "MIN",
+      "answers": [
+        {
+          "name": "Brook Lopez",
+          "value": 2567
+        },
+        {
+          "name": "Giannis Antetokounmpo",
+          "value": 2313
+        },
+        {
+          "name": "Taurean Prince",
+          "value": 2170
+        },
+        {
+          "name": "Damian Lillard",
+          "value": 2115
+        },
+        {
+          "name": "Gary Trent Jr.",
+          "value": 1901
         }
       ]
     },
@@ -56872,35 +56872,6 @@
       ]
     },
     {
-      "id": "live-minutes-CHI-2025-26",
-      "type": "team-season-minutes",
-      "prompt": "Top 5 en minutos jugados",
-      "detail": "CHI · 2025-26 · actualizado",
-      "unit": "MIN",
-      "answers": [
-        {
-          "name": "Matas Buzelis",
-          "value": 2232
-        },
-        {
-          "name": "Tre Jones",
-          "value": 1740
-        },
-        {
-          "name": "Josh Giddey",
-          "value": 1720
-        },
-        {
-          "name": "Isaac Okoro",
-          "value": 1681
-        },
-        {
-          "name": "Nikola Vucevic",
-          "value": 1472
-        }
-      ]
-    },
-    {
       "id": "live-minutes-DAL-2025-26",
       "type": "team-season-minutes",
       "prompt": "Top 5 en minutos jugados",
@@ -56930,31 +56901,31 @@
       ]
     },
     {
-      "id": "live-minutes-MEM-2025-26",
+      "id": "live-minutes-CHI-2025-26",
       "type": "team-season-minutes",
       "prompt": "Top 5 en minutos jugados",
-      "detail": "MEM · 2025-26 · actualizado",
+      "detail": "CHI · 2025-26 · actualizado",
       "unit": "MIN",
       "answers": [
         {
-          "name": "Jaylen Wells",
-          "value": 1808
+          "name": "Matas Buzelis",
+          "value": 2232
         },
         {
-          "name": "Cam Spencer",
-          "value": 1700
+          "name": "Tre Jones",
+          "value": 1740
         },
         {
-          "name": "Cedric Coward",
-          "value": 1584
+          "name": "Josh Giddey",
+          "value": 1720
         },
         {
-          "name": "Jaren Jackson Jr.",
-          "value": 1374
+          "name": "Isaac Okoro",
+          "value": 1681
         },
         {
-          "name": "Santi Aldama",
-          "value": 1190
+          "name": "Nikola Vucevic",
+          "value": 1472
         }
       ]
     },
@@ -56984,6 +56955,35 @@
         {
           "name": "Reed Sheppard",
           "value": 2131
+        }
+      ]
+    },
+    {
+      "id": "live-minutes-MEM-2025-26",
+      "type": "team-season-minutes",
+      "prompt": "Top 5 en minutos jugados",
+      "detail": "MEM · 2025-26 · actualizado",
+      "unit": "MIN",
+      "answers": [
+        {
+          "name": "Jaylen Wells",
+          "value": 1808
+        },
+        {
+          "name": "Cam Spencer",
+          "value": 1700
+        },
+        {
+          "name": "Cedric Coward",
+          "value": 1584
+        },
+        {
+          "name": "Jaren Jackson Jr.",
+          "value": 1374
+        },
+        {
+          "name": "Santi Aldama",
+          "value": 1190
         }
       ]
     },
@@ -57104,35 +57104,6 @@
       ]
     },
     {
-      "id": "live-minutes-DEN-2025-26",
-      "type": "team-season-minutes",
-      "prompt": "Top 5 en minutos jugados",
-      "detail": "DEN · 2025-26 · actualizado",
-      "unit": "MIN",
-      "answers": [
-        {
-          "name": "Jamal Murray",
-          "value": 2637
-        },
-        {
-          "name": "Nikola Jokic",
-          "value": 2253
-        },
-        {
-          "name": "Tim Hardaway Jr.",
-          "value": 2111
-        },
-        {
-          "name": "Bruce Brown",
-          "value": 1983
-        },
-        {
-          "name": "Cameron Johnson",
-          "value": 1636
-        }
-      ]
-    },
-    {
       "id": "live-minutes-SAS-2025-26",
       "type": "team-season-minutes",
       "prompt": "Top 5 en minutos jugados",
@@ -57162,31 +57133,31 @@
       ]
     },
     {
-      "id": "live-minutes-UTA-2025-26",
+      "id": "live-minutes-DEN-2025-26",
       "type": "team-season-minutes",
       "prompt": "Top 5 en minutos jugados",
-      "detail": "UTA · 2025-26 · actualizado",
+      "detail": "DEN · 2025-26 · actualizado",
       "unit": "MIN",
       "answers": [
         {
-          "name": "Ace Bailey",
-          "value": 1975
+          "name": "Jamal Murray",
+          "value": 2637
         },
         {
-          "name": "Kyle Filipowski",
-          "value": 1787
+          "name": "Nikola Jokic",
+          "value": 2253
         },
         {
-          "name": "Keyonte George",
-          "value": 1776
+          "name": "Tim Hardaway Jr.",
+          "value": 2111
         },
         {
-          "name": "Brice Sensabaugh",
-          "value": 1748
+          "name": "Bruce Brown",
+          "value": 1983
         },
         {
-          "name": "Cody Williams",
-          "value": 1618
+          "name": "Cameron Johnson",
+          "value": 1636
         }
       ]
     },
@@ -57220,31 +57191,31 @@
       ]
     },
     {
-      "id": "live-minutes-GSW-2025-26",
+      "id": "live-minutes-UTA-2025-26",
       "type": "team-season-minutes",
       "prompt": "Top 5 en minutos jugados",
-      "detail": "GSW · 2025-26 · actualizado",
+      "detail": "UTA · 2025-26 · actualizado",
       "unit": "MIN",
       "answers": [
         {
-          "name": "Brandin Podziemski",
-          "value": 2315
+          "name": "Ace Bailey",
+          "value": 1975
         },
         {
-          "name": "Draymond Green",
-          "value": 1855
+          "name": "Kyle Filipowski",
+          "value": 1787
         },
         {
-          "name": "Moses Moody",
-          "value": 1529
+          "name": "Keyonte George",
+          "value": 1776
         },
         {
-          "name": "Gui Santos",
-          "value": 1381
+          "name": "Brice Sensabaugh",
+          "value": 1748
         },
         {
-          "name": "Will Richard",
-          "value": 1364
+          "name": "Cody Williams",
+          "value": 1618
         }
       ]
     },
@@ -57274,6 +57245,35 @@
         {
           "name": "James Harden",
           "value": 1549
+        }
+      ]
+    },
+    {
+      "id": "live-minutes-GSW-2025-26",
+      "type": "team-season-minutes",
+      "prompt": "Top 5 en minutos jugados",
+      "detail": "GSW · 2025-26 · actualizado",
+      "unit": "MIN",
+      "answers": [
+        {
+          "name": "Brandin Podziemski",
+          "value": 2315
+        },
+        {
+          "name": "Draymond Green",
+          "value": 1855
+        },
+        {
+          "name": "Moses Moody",
+          "value": 1529
+        },
+        {
+          "name": "Gui Santos",
+          "value": 1381
+        },
+        {
+          "name": "Will Richard",
+          "value": 1364
         }
       ]
     },
@@ -57336,35 +57336,6 @@
       ]
     },
     {
-      "id": "live-minutes-ORL-2025-26",
-      "type": "team-season-minutes",
-      "prompt": "Top 5 en minutos jugados",
-      "detail": "ORL · 2025-26 · actualizado",
-      "unit": "MIN",
-      "answers": [
-        {
-          "name": "Desmond Bane",
-          "value": 2740
-        },
-        {
-          "name": "Paolo Banchero",
-          "value": 2489
-        },
-        {
-          "name": "Wendell Carter Jr.",
-          "value": 2271
-        },
-        {
-          "name": "Anthony Black",
-          "value": 1899
-        },
-        {
-          "name": "Tristan da Silva",
-          "value": 1883
-        }
-      ]
-    },
-    {
       "id": "live-minutes-BOS-2025-26",
       "type": "team-season-minutes",
       "prompt": "Top 5 en minutos jugados",
@@ -57390,6 +57361,35 @@
         {
           "name": "Neemias Queta",
           "value": 1911
+        }
+      ]
+    },
+    {
+      "id": "live-minutes-ORL-2025-26",
+      "type": "team-season-minutes",
+      "prompt": "Top 5 en minutos jugados",
+      "detail": "ORL · 2025-26 · actualizado",
+      "unit": "MIN",
+      "answers": [
+        {
+          "name": "Desmond Bane",
+          "value": 2740
+        },
+        {
+          "name": "Paolo Banchero",
+          "value": 2489
+        },
+        {
+          "name": "Wendell Carter Jr.",
+          "value": 2271
+        },
+        {
+          "name": "Anthony Black",
+          "value": 1899
+        },
+        {
+          "name": "Tristan da Silva",
+          "value": 1883
         }
       ]
     },
@@ -57452,35 +57452,6 @@
       ]
     },
     {
-      "id": "live-minutes-DET-2025-26",
-      "type": "team-season-minutes",
-      "prompt": "Top 5 en minutos jugados",
-      "detail": "DET · 2025-26 · actualizado",
-      "unit": "MIN",
-      "answers": [
-        {
-          "name": "Cade Cunningham",
-          "value": 2159
-        },
-        {
-          "name": "Duncan Robinson",
-          "value": 2098
-        },
-        {
-          "name": "Jalen Duren",
-          "value": 1962
-        },
-        {
-          "name": "Ausar Thompson",
-          "value": 1880
-        },
-        {
-          "name": "Tobias Harris",
-          "value": 1732
-        }
-      ]
-    },
-    {
       "id": "live-minutes-IND-2025-26",
       "type": "team-season-minutes",
       "prompt": "Top 5 en minutos jugados",
@@ -57506,6 +57477,35 @@
         {
           "name": "Ben Sheppard",
           "value": 1378
+        }
+      ]
+    },
+    {
+      "id": "live-minutes-DET-2025-26",
+      "type": "team-season-minutes",
+      "prompt": "Top 5 en minutos jugados",
+      "detail": "DET · 2025-26 · actualizado",
+      "unit": "MIN",
+      "answers": [
+        {
+          "name": "Cade Cunningham",
+          "value": 2159
+        },
+        {
+          "name": "Duncan Robinson",
+          "value": 2098
+        },
+        {
+          "name": "Jalen Duren",
+          "value": 1962
+        },
+        {
+          "name": "Ausar Thompson",
+          "value": 1880
+        },
+        {
+          "name": "Tobias Harris",
+          "value": 1732
         }
       ]
     },
@@ -57684,35 +57684,6 @@
       ]
     },
     {
-      "id": "live-minutes-TOR-2025-26",
-      "type": "team-season-minutes",
-      "prompt": "Top 5 en minutos jugados",
-      "detail": "TOR · 2025-26 · actualizado",
-      "unit": "MIN",
-      "answers": [
-        {
-          "name": "Scottie Barnes",
-          "value": 2664
-        },
-        {
-          "name": "Brandon Ingram",
-          "value": 2590
-        },
-        {
-          "name": "Immanuel Quickley",
-          "value": 2216
-        },
-        {
-          "name": "Jamal Shead",
-          "value": 1839
-        },
-        {
-          "name": "Sandro Mamukelashvili",
-          "value": 1735
-        }
-      ]
-    },
-    {
       "id": "live-minutes-BRK-2025-26",
       "type": "team-season-minutes",
       "prompt": "Top 5 en minutos jugados",
@@ -57738,6 +57709,35 @@
         {
           "name": "Drake Powell",
           "value": 1307
+        }
+      ]
+    },
+    {
+      "id": "live-minutes-TOR-2025-26",
+      "type": "team-season-minutes",
+      "prompt": "Top 5 en minutos jugados",
+      "detail": "TOR · 2025-26 · actualizado",
+      "unit": "MIN",
+      "answers": [
+        {
+          "name": "Scottie Barnes",
+          "value": 2664
+        },
+        {
+          "name": "Brandon Ingram",
+          "value": 2590
+        },
+        {
+          "name": "Immanuel Quickley",
+          "value": 2216
+        },
+        {
+          "name": "Jamal Shead",
+          "value": 1839
+        },
+        {
+          "name": "Sandro Mamukelashvili",
+          "value": 1735
         }
       ]
     },
@@ -58090,35 +58090,6 @@
       ]
     },
     {
-      "id": "live-minutes-TOR-2026-27",
-      "type": "team-season-minutes",
-      "prompt": "Top 5 en minutos jugados",
-      "detail": "TOR · 2026-27 · actualizado",
-      "unit": "MIN",
-      "answers": [
-        {
-          "name": "Ja'Kobe Walter",
-          "value": 691
-        },
-        {
-          "name": "Immanuel Quickley",
-          "value": 623
-        },
-        {
-          "name": "Scottie Barnes",
-          "value": 575
-        },
-        {
-          "name": "Jamal Shead",
-          "value": 523
-        },
-        {
-          "name": "Jakob Poeltl",
-          "value": 519
-        }
-      ]
-    },
-    {
       "id": "live-minutes-MIL-2026-27",
       "type": "team-season-minutes",
       "prompt": "Top 5 en minutos jugados",
@@ -58148,31 +58119,31 @@
       ]
     },
     {
-      "id": "live-minutes-DAL-2026-27",
+      "id": "live-minutes-TOR-2026-27",
       "type": "team-season-minutes",
       "prompt": "Top 5 en minutos jugados",
-      "detail": "DAL · 2026-27 · actualizado",
+      "detail": "TOR · 2026-27 · actualizado",
       "unit": "MIN",
       "answers": [
         {
-          "name": "Cooper Flagg",
-          "value": 725
+          "name": "Ja'Kobe Walter",
+          "value": 691
         },
         {
-          "name": "P.J. Washington",
-          "value": 617
+          "name": "Immanuel Quickley",
+          "value": 623
         },
         {
-          "name": "Kyrie Irving",
-          "value": 569
+          "name": "Scottie Barnes",
+          "value": 575
         },
         {
-          "name": "Zaccharie Risacher",
-          "value": 515
+          "name": "Jamal Shead",
+          "value": 523
         },
         {
-          "name": "Daniel Gafford",
-          "value": 512
+          "name": "Jakob Poeltl",
+          "value": 519
         }
       ]
     },
@@ -58206,31 +58177,31 @@
       ]
     },
     {
-      "id": "live-minutes-NOP-2026-27",
+      "id": "live-minutes-DAL-2026-27",
       "type": "team-season-minutes",
       "prompt": "Top 5 en minutos jugados",
-      "detail": "NOP · 2026-27 · actualizado",
+      "detail": "DAL · 2026-27 · actualizado",
       "unit": "MIN",
       "answers": [
         {
-          "name": "Jeremiah Fears",
-          "value": 771
+          "name": "Cooper Flagg",
+          "value": 725
         },
         {
-          "name": "Saddiq Bey",
-          "value": 757
+          "name": "P.J. Washington",
+          "value": 617
         },
         {
-          "name": "Zion Williamson",
-          "value": 732
+          "name": "Kyrie Irving",
+          "value": 569
         },
         {
-          "name": "Herbert Jones",
-          "value": 580
+          "name": "Zaccharie Risacher",
+          "value": 515
         },
         {
-          "name": "Derik Queen",
-          "value": 546
+          "name": "Daniel Gafford",
+          "value": 512
         }
       ]
     },
@@ -58260,6 +58231,35 @@
         {
           "name": "Mikel Brown Jr.",
           "value": 477
+        }
+      ]
+    },
+    {
+      "id": "live-minutes-NOP-2026-27",
+      "type": "team-season-minutes",
+      "prompt": "Top 5 en minutos jugados",
+      "detail": "NOP · 2026-27 · actualizado",
+      "unit": "MIN",
+      "answers": [
+        {
+          "name": "Jeremiah Fears",
+          "value": 771
+        },
+        {
+          "name": "Saddiq Bey",
+          "value": 757
+        },
+        {
+          "name": "Zion Williamson",
+          "value": 732
+        },
+        {
+          "name": "Herbert Jones",
+          "value": 580
+        },
+        {
+          "name": "Derik Queen",
+          "value": 546
         }
       ]
     },
@@ -58322,35 +58322,6 @@
       ]
     },
     {
-      "id": "live-minutes-NYK-2026-27",
-      "type": "team-season-minutes",
-      "prompt": "Top 5 en minutos jugados",
-      "detail": "NYK · 2026-27 · actualizado",
-      "unit": "MIN",
-      "answers": [
-        {
-          "name": "Jalen Brunson",
-          "value": 840
-        },
-        {
-          "name": "Karl-Anthony Towns",
-          "value": 724
-        },
-        {
-          "name": "Mikal Bridges",
-          "value": 685
-        },
-        {
-          "name": "Landry Shamet",
-          "value": 678
-        },
-        {
-          "name": "OG Anunoby",
-          "value": 614
-        }
-      ]
-    },
-    {
       "id": "live-minutes-CHO-2026-27",
       "type": "team-season-minutes",
       "prompt": "Top 5 en minutos jugados",
@@ -58380,31 +58351,31 @@
       ]
     },
     {
-      "id": "live-minutes-CHI-2026-27",
+      "id": "live-minutes-NYK-2026-27",
       "type": "team-season-minutes",
       "prompt": "Top 5 en minutos jugados",
-      "detail": "CHI · 2026-27 · actualizado",
+      "detail": "NYK · 2026-27 · actualizado",
       "unit": "MIN",
       "answers": [
         {
-          "name": "Matas Buzelis",
-          "value": 626
+          "name": "Jalen Brunson",
+          "value": 840
         },
         {
-          "name": "Josh Giddey",
-          "value": 579
+          "name": "Karl-Anthony Towns",
+          "value": 724
         },
         {
-          "name": "Isaac Okoro",
-          "value": 554
+          "name": "Mikal Bridges",
+          "value": 685
         },
         {
-          "name": "Jalen Smith",
-          "value": 489
+          "name": "Landry Shamet",
+          "value": 678
         },
         {
-          "name": "Tre Jones",
-          "value": 456
+          "name": "OG Anunoby",
+          "value": 614
         }
       ]
     },
@@ -58438,31 +58409,31 @@
       ]
     },
     {
-      "id": "live-minutes-IND-2026-27",
+      "id": "live-minutes-CHI-2026-27",
       "type": "team-season-minutes",
       "prompt": "Top 5 en minutos jugados",
-      "detail": "IND · 2026-27 · actualizado",
+      "detail": "CHI · 2026-27 · actualizado",
       "unit": "MIN",
       "answers": [
         {
-          "name": "Pascal Siakam",
-          "value": 725
+          "name": "Matas Buzelis",
+          "value": 626
         },
         {
-          "name": "Andrew Nembhard",
-          "value": 644
+          "name": "Josh Giddey",
+          "value": 579
         },
         {
-          "name": "Aaron Nesmith",
-          "value": 599
+          "name": "Isaac Okoro",
+          "value": 554
         },
         {
-          "name": "Kelly Oubre Jr.",
-          "value": 567
+          "name": "Jalen Smith",
+          "value": 489
         },
         {
-          "name": "Ivica Zubac",
-          "value": 480
+          "name": "Tre Jones",
+          "value": 456
         }
       ]
     },
@@ -58496,31 +58467,31 @@
       ]
     },
     {
-      "id": "live-minutes-PHI-2026-27",
+      "id": "live-minutes-IND-2026-27",
       "type": "team-season-minutes",
       "prompt": "Top 5 en minutos jugados",
-      "detail": "PHI · 2026-27 · actualizado",
+      "detail": "IND · 2026-27 · actualizado",
       "unit": "MIN",
       "answers": [
         {
-          "name": "Tyrese Maxey",
-          "value": 848
+          "name": "Pascal Siakam",
+          "value": 725
         },
         {
-          "name": "VJ Edgecombe",
-          "value": 815
+          "name": "Andrew Nembhard",
+          "value": 644
         },
         {
-          "name": "LeBron James",
-          "value": 622
+          "name": "Aaron Nesmith",
+          "value": 599
         },
         {
-          "name": "Kentavious Caldwell-Pope",
-          "value": 600
+          "name": "Kelly Oubre Jr.",
+          "value": 567
         },
         {
-          "name": "Joel Embiid",
-          "value": 574
+          "name": "Ivica Zubac",
+          "value": 480
         }
       ]
     },
@@ -58554,31 +58525,31 @@
       ]
     },
     {
-      "id": "live-minutes-SAS-2026-27",
+      "id": "live-minutes-PHI-2026-27",
       "type": "team-season-minutes",
       "prompt": "Top 5 en minutos jugados",
-      "detail": "SAS · 2026-27 · actualizado",
+      "detail": "PHI · 2026-27 · actualizado",
       "unit": "MIN",
       "answers": [
         {
-          "name": "Stephon Castle",
-          "value": 743
+          "name": "Tyrese Maxey",
+          "value": 848
         },
         {
-          "name": "Victor Wembanyama",
-          "value": 721
+          "name": "VJ Edgecombe",
+          "value": 815
         },
         {
-          "name": "Devin Vassell",
-          "value": 714
+          "name": "LeBron James",
+          "value": 622
         },
         {
-          "name": "Julian Champagnie",
-          "value": 689
+          "name": "Kentavious Caldwell-Pope",
+          "value": 600
         },
         {
-          "name": "De'Aaron Fox",
-          "value": 653
+          "name": "Joel Embiid",
+          "value": 574
         }
       ]
     },
@@ -58608,6 +58579,35 @@
         {
           "name": "Cameron Boozer",
           "value": 494
+        }
+      ]
+    },
+    {
+      "id": "live-minutes-SAS-2026-27",
+      "type": "team-season-minutes",
+      "prompt": "Top 5 en minutos jugados",
+      "detail": "SAS · 2026-27 · actualizado",
+      "unit": "MIN",
+      "answers": [
+        {
+          "name": "Stephon Castle",
+          "value": 743
+        },
+        {
+          "name": "Victor Wembanyama",
+          "value": 721
+        },
+        {
+          "name": "Devin Vassell",
+          "value": 714
+        },
+        {
+          "name": "Julian Champagnie",
+          "value": 689
+        },
+        {
+          "name": "De'Aaron Fox",
+          "value": 653
         }
       ]
     },
